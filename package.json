@@ -9,8 +9,11 @@
     "start": "NODE_ENV=production bun src/index.ts"
   },
   "dependencies": {
+    "bun-plugin-tailwind": "^0.1.2",
+    "motion": "^15.0.3",
     "react": "^19",
-    "react-dom": "^19"
+    "react-dom": "^19",
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@types/react": "^19",
