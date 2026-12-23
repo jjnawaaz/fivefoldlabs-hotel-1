@@ -9,7 +9,6 @@ import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { App } from "./App";
 import { SmoothScroll } from "./components/layout/SmoothScroll";
-import "./index.css";
 import "lenis/dist/lenis.css";
 
 const elem = document.getElementById("root")!;
