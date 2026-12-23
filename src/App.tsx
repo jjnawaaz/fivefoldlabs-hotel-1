@@ -1,30 +1,31 @@
-import { motion } from "motion/react";
+import { Navbar } from "./components/layout/Navbar";
+
+import { Hero } from "./sections/hero/Hero";
+import { About } from "./sections/about/About";
+import { Rooms } from "./sections/rooms/Rooms";
+import { Dining } from "./sections/dining/Dining";
+import { Experiences } from "./sections/experiences/Experiences";
+import { Gallery } from "./sections/gallery/Gallery";
+import { SiteIntro } from "./components/layout/SiteIntro";
+import { Footer } from "./components/layout/Footer";
 
 export function App() {
   return (
-    <main className="min-h-screen bg-background flex items-center justify-center">
-      <div className="text-center space-y-6">
-        <motion.h1
-          initial={{ opacity: 0, y: 40 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1 }}
-          className="font-display text-hero text-primary"
-        >
-          Luxury Hotel
-        </motion.h1>
+    <>
+      <SiteIntro>
+        <Navbar />
 
-        <p className="font-script text-5xl text-foreground">
-          An unforgettable experience
-        </p>
+        <main>
+          <Hero />
+          <About />
+          <Rooms />
+          <Dining />
+          <Experiences />
+          <Gallery />
+        </main>
 
-        <p className="font-body text-secondary">
-          Experience luxury. Experience comfort.
-        </p>
-
-        <button className="rounded-pill bg-primary px-8 py-3 text-background-deep hover:bg-primary-light transition-colors">
-          Discover More
-        </button>
-      </div>
-    </main>
+        <Footer />
+      </SiteIntro>
+    </>
   );
 }

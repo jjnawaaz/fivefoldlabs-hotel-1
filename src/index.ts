@@ -3,9 +3,12 @@ import index from "./index.html";
 
 const server = serve({
   routes: {
-    // Serve index.html for all unmatched routes.
-    "/*": index,
+    // Serve images from public/images
+    "/images/*": {
+      dir: "./public/images",
+    },
 
+    // API routes
     "/api/hello": {
       async GET(req) {
         return Response.json({
@@ -21,19 +24,19 @@ const server = serve({
       },
     },
 
-    "/api/hello/:name": async req => {
+    "/api/hello/:name": async (req) => {
       const name = req.params.name;
       return Response.json({
         message: `Hello, ${name}!`,
       });
     },
+
+    // Frontend fallback
+    "/*": index,
   },
 
   development: process.env.NODE_ENV !== "production" && {
-    // Enable browser hot reloading in development
     hmr: true,
-
-    // Echo console logs from the browser to the server
     console: true,
   },
 });
