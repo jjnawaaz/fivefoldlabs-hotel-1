@@ -64,7 +64,7 @@ export function Hero() {
     <section
       ref={sectionRef}
       id={sectionIds.home}
-      className="relative h-[500vh] bg-background"
+      className="relative h-[500svh] bg-background"
     >
       <div className="sticky top-0 h-[100svh] overflow-hidden">
         {/* FULL-SCREEN IMAGE SEQUENCE */}
