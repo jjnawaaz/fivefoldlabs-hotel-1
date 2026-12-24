@@ -26,7 +26,7 @@ export function Dining() {
               {diningContent.eyebrow}
             </p>
 
-            <h2 className="font-display text-section text-foreground">
+            <h2 className="font-display text-4xl sm:text-5xl md:text-section text-foreground">
               {diningContent.title}
             </h2>
           </motion.div>
@@ -38,12 +38,12 @@ export function Dining() {
             transition={{ ...revealTransition, delay: 0.15 }}
             className="max-w-sm md:pb-2"
           >
-            <p className="font-display text-2xl font-light leading-snug text-foreground md:text-3xl">
+            <p className="font-display text-xl font-light leading-snug text-foreground sm:text-2xl md:text-3xl">
               {diningContent.lead}
               <span className="text-primary">{diningContent.accent}</span>
             </p>
 
-            <p className="mt-4 text-sm leading-7 text-secondary">
+            <p className="mt-3 text-xs leading-6 text-secondary sm:mt-4 sm:text-sm sm:leading-7">
               {diningContent.description}
             </p>
           </motion.div>
@@ -80,12 +80,12 @@ export function Dining() {
 
               <div className="absolute inset-0 bg-gradient-to-t from-background-deep/90 via-background-deep/10 to-transparent" />
 
-              <div className="absolute inset-x-0 bottom-0 p-4">
+              <div className="absolute inset-x-0 bottom-0 p-3 sm:p-4">
                 <p className="text-[9px] tracking-[0.22em] text-primary">
                   {item.label}
                 </p>
 
-                <p className="mt-2 font-display text-lg font-light text-foreground">
+                <p className="mt-1 font-display text-base font-light leading-snug text-foreground sm:mt-2 sm:text-lg">
                   {item.detail}
                 </p>
               </div>
@@ -145,7 +145,7 @@ export function Dining() {
           transition={revealTransition}
           className="mt-12 flex flex-col justify-between gap-4 border-t border-border pt-6 sm:flex-row sm:items-center"
         >
-          <p className="font-display text-2xl font-light text-foreground">
+          <p className="font-display text-xl font-light text-foreground sm:text-2xl">
             {diningContent.footerTitle}
           </p>
 
