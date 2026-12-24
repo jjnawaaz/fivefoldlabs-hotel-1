@@ -66,7 +66,7 @@ export function Hero() {
       id={sectionIds.home}
       className="relative h-[500svh] bg-background"
     >
-      <div className="sticky top-0 h-[100svh] overflow-hidden">
+      <div className="sticky top-0 h-dvh overflow-hidden">
         {/* FULL-SCREEN IMAGE SEQUENCE */}
         <div className="absolute inset-0">
           {heroSlides.map((slide, index) => (
